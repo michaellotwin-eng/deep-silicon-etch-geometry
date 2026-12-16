@@ -72,3 +72,5 @@ python conclusion.py
 ```
 
 The first script verifies extraction and training membership, prints fit diagnostics and writes the figure and prediction table. Signed errors are prediction minus observation. The second rebuilds the one-page PDF. The [MIT license](LICENSE) covers the original project materials. The paper remains under its original terms.
+
+<!-- Summary of feature geometry and silicon etch depth. -->
