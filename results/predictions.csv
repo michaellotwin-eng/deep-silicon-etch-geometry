@@ -1,0 +1,9 @@
+id,model,effective_um,extrapolation,predicted_um,label_sensitivity_um,signed_error_um,check
+T15,width,15.0,True,520.954,1.084,,above_threshold
+T15,Dh,15.0,True,520.954,1.084,,above_threshold
+H15,width,15.0,True,520.954,1.084,107.954,point
+H15,Dh,7.5,False,440.529,0.602,27.529,point
+H25,width,25.0,True,580.224,1.466,,above_threshold
+H25,Dh,12.5,True,499.799,0.948,,at_or_below_threshold
+R8,width,8.0,False,448.017,0.635,,wrong_order
+R8,Dh,6.8966,False,430.796,0.56,,wrong_order

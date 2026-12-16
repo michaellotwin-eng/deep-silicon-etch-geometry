@@ -1,0 +1,31 @@
+id,page,source,shape,width_or_diameter_um,length_um,process,time_min,wafer_um,relation,depth_um,reference,measurement_uncertainty,reading_halfwidth_um,role,x_px,y_px,notes
+T2,702,Fig 4,long,2,>1000,ramped,150 or 180,500,point,290,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T3,702,Fig 4,long,3,>1000,ramped,150 or 180,500,point,336,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T4,702,Fig 4,long,4,>1000,ramped,150 or 180,500,point,367,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T5,702,Fig 4,long,5,>1000,ramped,150 or 180,500,point,388,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T6,702,Fig 4,long,6,>1000,ramped,150 or 180,500,point,410,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T10,702,Fig 4,long,10,>1000,ramped,150 or 180,500,point,480,,NR,0.5,conditional_fit,,,150 in prose and caption vs 180 in heading. Wafer from panel and local text.
+T15,702,Deep HAR Circular Holes,long,15,NR,ramped,150,NR,>,520,,NR,,check,,,Treated as long by context. No length given.
+H15,703,Fig 8 left,hole,15,NA,ramped,150,550,point,413,,NR,0.5,test,,,Blue heading. Consistent with >400 inside SEM and on p702.
+H25,703,Fig 8 right,hole,25,NA,ramped,150,550,>,500,,NR,,test,,,Strict lower bound. Wafer thickness is not an observed depth.
+R8,702,Deep HAR Circular Holes,rectangle,8,50,ramped,150 inferred,NR,deeper_than,,H15,NR,,order,,,Comparison in same paragraph. Duration not independently specified.
+F7_10,703,Fig 7,long,10,>1000,ramped,>130,1000,approx,470,,NR,6,excluded,175,347,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_12,703,Fig 7,long,12,>1000,ramped,>130,1000,approx,498,,NR,6,excluded,184,321,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_14,703,Fig 7,long,14,>1000,ramped,>130,1000,approx,520,,NR,6,excluded,192,301,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_16,703,Fig 7,long,16,>1000,ramped,>130,1000,approx,547,,NR,6,excluded,201,276,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_18,703,Fig 7,long,18,>1000,ramped,>130,1000,approx,569,,NR,6,excluded,209,256,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_20,703,Fig 7,long,20,>1000,ramped,>130,1000,approx,592,,NR,6,excluded,218,235,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_22,703,Fig 7,long,22,>1000,ramped,>130,1000,approx,610,,NR,6,excluded,227,219,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_24,703,Fig 7,long,24,>1000,ramped,>130,1000,approx,615,,NR,6,excluded,235,214,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_26,703,Fig 7,long,26,>1000,ramped,>130,1000,approx,626,,NR,6,excluded,244,204,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_28,703,Fig 7,long,28,>1000,ramped,>130,1000,approx,639,,NR,6,excluded,252,192,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_30,703,Fig 7,long,30,>1000,ramped,>130,1000,approx,646,,NR,6,excluded,261,186,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_35,703,Fig 7,long,35,>1000,ramped,>130,1000,approx,660,,NR,6,excluded,282,173,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_40,703,Fig 7,long,40,>1000,ramped,>130,1000,approx,675,,NR,6,excluded,304,159,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_45,703,Fig 7,long,45,>1000,ramped,>130,1000,approx,691,,NR,6,excluded,325,145,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_50,703,Fig 7,long,50,>1000,ramped,>130,1000,approx,699,,NR,6,excluded,347,137,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_60,703,Fig 7,long,60,>1000,ramped,>130,1000,approx,708,,NR,6,excluded,389,129,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_70,703,Fig 7,long,70,>1000,ramped,>130,1000,approx,715,,NR,6,excluded,432,123,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_80,703,Fig 7,long,80,>1000,ramped,>130,1000,approx,725,,NR,6,excluded,475,114,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_90,703,Fig 7,long,90,>1000,ramped,>130,1000,approx,730,,NR,6,excluded,518,109,Width inferred to nearest micrometer. Run from p702 and Fig 6.
+F7_100,703,Fig 7,long,100,>1000,ramped,>130,1000,approx,766,,NR,6,excluded,561,76,Width inferred to nearest micrometer. Run from p702 and Fig 6.
