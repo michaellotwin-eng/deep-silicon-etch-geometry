@@ -1,3 +1,4 @@
+# Evaluation of width and hydraulic diameter models for silicon etch depth.
 """Reproduce the UDRIE comparison offline. All dimensions are in micrometers."""
 import csv
 from pathlib import Path
