@@ -1,3 +1,4 @@
+# Generation of the silicon etch geometry research note.
 """Generate the one-page research note after analysis.py."""
 import csv
 from pathlib import Path
