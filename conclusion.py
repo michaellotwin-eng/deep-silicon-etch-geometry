@@ -27,7 +27,7 @@ def paragraph(y,title,s):
     return y-15
 
 line(42,754,"PROCESS ENGINEERING    /    SILICON DRIE                                      RESEARCH NOTE     01",10,"Helvetica-Bold",teal)
-line(42,716,"Can trench depth predict hole depth?",25,"Helvetica-Bold")
+line(42,716,"Feature Geometry and Silicon Etch Depth",25,"Helvetica-Bold")
 y=paragraph(684,"A same-width comparison rules out a universal width curve",
     "At 150 min with ramped parameters, a 15 µm trench exceeded 520 µm in depth. The 15 µm hole reached 413 µm (p. 702 and Fig. 8). The gap exceeds 107 µm at the printed values. Any width-only rule predicts a tie. The paper does not establish identical surroundings or a common wafer, so this difference cannot be assigned to opening shape alone.")
 y=paragraph(y,"A conditional fit reduces one error",

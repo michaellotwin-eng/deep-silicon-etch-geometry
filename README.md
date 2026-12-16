@@ -1,4 +1,4 @@
-# Can long-trench models predict deep silicon etch depth?
+# Feature Geometry and Silicon Etch Depth
 
 **Equal nominal width failed to predict equal depth.** Tang et al. reported a trench deeper than 520 µm and a circular hole 413 µm deep at the same nominal 15 µm opening and 150 min ramped recipe. Hydraulic diameter improves one conditional prediction, but reverses the reported ordering of a short rectangle and a circular hole. Local pattern loading remains an alternative explanation.
 
@@ -6,7 +6,7 @@
 
 ![Reported and predicted depths for a trench, two holes and a short rectangle. Open arrows indicate lower limits.](results/depth.png)
 
-## 1. Which comparisons survive a process audit?
+## 1. Process comparability and selection criteria
 
 The sole source is Y. Tang, A. Sandoughsaz and K. Najafi, [Ultra High Aspect-Ratio and Thick Deep Silicon Etching (UDRIE)](https://engineering.purdue.edu/oxidemems/conferences/mems2017/PDFs/Papers/pg0700.pdf), IEEE MEMS 2017, pp. 700–703. Page references follow the printed proceedings.
 

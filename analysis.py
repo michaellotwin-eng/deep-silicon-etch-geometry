@@ -90,7 +90,7 @@ print("Linear interpolation for H15 using Dh/2",np.interp(effective(data["H15"],
 navy,blue,orange = "#152f45","#007a78","#ba501e"
 fig,ax = plt.subplots(figsize=(10,5.35))
 fig.subplots_adjust(left=.224,right=.966,top=.736,bottom=.255)
-fig.text(.036,.911,"Can long trenches predict hole depth?",weight="bold",color=navy,size=19)
+fig.text(.036,.911,"Feature Geometry and Silicon Etch Depth",weight="bold",color=navy,size=19)
 fig.text(.036,.845,"Ramped silicon DRIE   /   150 min assumed for Fig. 4   /   Nominal mask dimensions",color=navy,size=11)
 ax.set(xlim=(390,608),ylim=(-.55,3.55),xticks=range(400,601,25))
 ax.set_yticks([3,2,1,0],["15 µm long trench","15 µm hole","25 µm hole","8 × 50 µm trench"])
